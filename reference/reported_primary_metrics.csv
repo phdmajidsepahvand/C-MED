@@ -13,3 +13,4 @@ MAHNOB-HCI,EEGNet,44.8,10.0,manuscript full EEG test
 MAHNOB-HCI,EEGSimpleConv,61.2,6.5,manuscript full EEG test
 MAHNOB-HCI,LaBraM,45.6,13.0,manuscript full EEG test
 MAHNOB-HCI,DSTMNet,65.8,5.5,manuscript full EEG test
+MAHNOB-HCI,Teacher,74.2,3.0,manuscript paired test subset

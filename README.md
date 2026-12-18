@@ -206,3 +206,17 @@ appropriate to your institution and collaborations. The included gitignore
 excludes raw data, recordings, caches, predictions, and model weights by
 default. Deposit only consent-compliant, de-identified genuine predictions
 and allowed artifacts through your chosen archival repository.
+
+## Reviewer deposit utilities
+
+See [docs/REVIEWER_DEPOSIT.md](docs/REVIEWER_DEPOSIT.md) for the release checklist.
+The `splits/` directory contains the configured subject assignment CSVs.
+`python -m scripts.recompute_primary` rebuilds internal primary, class-level
+and matched results from the actual predictions alone, without raw EEG,
+video or embeddings. `python -m scripts.audit_deposit` inventories checkpoint
+and prediction artifacts with SHA-256 checksums and reports missing runs and
+incomplete external adapters. Both commands require real artifacts for a
+complete analysis/deposit. They do not generate or infer predictions or weights.
+The revised reconstruction also explicitly sets the manuscript's weight
+decay (1e-4), cosine schedule (minimum learning rate 1e-6), and encoder/MLP
+dropout (0.2/0.3); the exact original model layout remains unverified.

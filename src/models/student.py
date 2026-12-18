@@ -5,6 +5,6 @@ class Student(nn.Module):
         super().__init__()
         d=encoder["embedding"];h=encoder["student_head_hidden"]
         self.eeg_encoder=EEGEncoder(**encoder)
-        self.head=nn.Linear(d,n_classes) if baseline else nn.Sequential(nn.Linear(d,h),nn.LayerNorm(h),nn.GELU(),nn.Linear(h,n_classes))
+        self.head=nn.Linear(d,n_classes) if baseline else nn.Sequential(nn.Linear(d,h),nn.LayerNorm(h),nn.GELU(),nn.Dropout(encoder.get("head_dropout",0.3)),nn.Linear(h,n_classes))
     def encode(self,x):return self.eeg_encoder(x)[1]
     def forward(self,x):return self.head(self.encode(x))

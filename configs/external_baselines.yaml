@@ -1,12 +1,43 @@
-# Optional overrides. Factories receive n_chans, n_times, n_outputs, sfreq,
-# channel_names and kwargs; return torch.nn.Module emitting [B,n_outputs] logits.
-# BIOT and LaBraM MUST have genuine pretrained checkpoints/adapters.
+# Reconstruction settings, not the original experiment's selected per-fold
+# hyperparameters. Shared training options are in common.yaml.
+# All adapters receive 32 channels, 256 samples, 128 Hz and six MAHNOB classes.
+ATCNet:
+  layout: BCT
+  kwargs: {}
+Deep4Net:
+  layout: BCT
+  kwargs:
+    final_conv_length: auto
+    pool_time_length: 2
+    pool_time_stride: 2
+EEGConformer:
+  layout: BCT
+  kwargs:
+    final_fc_length: auto
+EEGITNet:
+  layout: BCT
+  kwargs: {}
+EEGNet:
+  layout: BCT
+  kwargs: {}
+EEGSimpleConv:
+  layout: BCT
+  kwargs: {}
+# These names are deliberately not silently substituted with another model.
+# Supply the original adapted pretrained checkpoints and factory for BIOT/LaBraM,
+# and the appropriate official DSTMNet factory.
 BIOT:
   factory: null
   weights: null
+  layout: BCT
+  kwargs: {}
 LaBraM:
   factory: null
   weights: null
+  layout: BCT
+  kwargs: {}
 DSTMNet:
   factory: null
   weights: null
+  layout: BCT
+  kwargs: {}

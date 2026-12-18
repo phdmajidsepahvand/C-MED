@@ -45,6 +45,7 @@ def train_model(model,train,val,cfg,seed,device,path,kind,teacher=None,variant="
         teacher.to(device).eval()
         for p in teacher.parameters():p.requires_grad=False
     epochs=c["teacher_epochs" if is_teacher else "student_epochs"]
+    scheduler=torch.optim.lr_scheduler.CosineAnnealingLR(optimizer,T_max=epochs,eta_min=c.get("min_lr",1e-6))
     if str(device).startswith("cuda"):torch.cuda.reset_peak_memory_stats(device)
     best=-float("inf");state=None;history=[];stale=0;started=time.perf_counter()
     for epoch in range(1,epochs+1):
@@ -72,6 +73,7 @@ def train_model(model,train,val,cfg,seed,device,path,kind,teacher=None,variant="
             best=f1;stale=0;best_epoch=epoch
             state={key:v.detach().cpu().clone() for key,v in model.state_dict().items()}
         else:stale+=1
+        scheduler.step()
         if stale>=c["patience"]:break
     if state is None:raise RuntimeError("No validation checkpoint")
     model.load_state_dict(state);model.eval()

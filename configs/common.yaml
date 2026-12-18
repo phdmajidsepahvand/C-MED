@@ -7,6 +7,8 @@ face_frames: 10
 face_min_valid: 6
 encoder:
   hidden: 256
+  encoder_dropout: 0.2
+  head_dropout: 0.3
   kernel_size: 7
   layers: 3
   embedding: 256
@@ -21,7 +23,8 @@ training:
   patience: 15
   teacher_lr: 0.0001
   student_lr: 0.00005
-  weight_decay: 0.01
+  weight_decay: 0.0001
+  min_lr: 0.000001
   tau: 0.07
   temperature: 4
   alpha: 0.6

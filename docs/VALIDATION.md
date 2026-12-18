@@ -34,3 +34,14 @@ Before public deposition, review the data-use agreements, provide the real
 dataset metadata and external-model integrations, execute the full pipeline,
 check the quantitative comparisons, and archive the verified original or
 reproduced outputs with the split manifests and model/checkpoint provenance.
+
+## Reviewer deposit supplement validation
+
+The updated package passed all 12 tests (CPU PyTorch 2.5.1+cpu).
+Added checks exercise the prediction-only recomputation script on temporary
+software fixtures, verify static split CSV coverage and DEAP Teacher internal
+validation, and verify that the deposit audit fails on missing artifacts.
+The reconstructed training loop was tested again after matching the
+manuscript's explicitly specified optimizer schedule, weight decay and
+dropout settings. The original prediction files and Student checkpoints
+remain unavailable; none were synthesized or included as research outputs.

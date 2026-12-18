@@ -1,10 +1,10 @@
 import torch
 from torch import nn
 class FaceEncoder(nn.Module):
-    def __init__(self,face_features=650,embedding=256,**_):
+    def __init__(self,face_features=650,embedding=256,head_dropout=0.3,**_):
         super().__init__()
         self.scorer=nn.Linear(face_features,1,bias=False)
-        self.pool_mlp=nn.Sequential(nn.Linear(face_features,embedding),nn.LayerNorm(embedding),nn.GELU(),nn.Linear(embedding,embedding))
+        self.pool_mlp=nn.Sequential(nn.Linear(face_features,embedding),nn.LayerNorm(embedding),nn.GELU(),nn.Dropout(head_dropout),nn.Linear(embedding,embedding))
         self.frame_projection=nn.Linear(face_features,embedding)
     def forward(self,x,valid):
         if not valid.any(1).all():raise ValueError("Face encoder cannot receive a window without valid frames")

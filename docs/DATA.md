@@ -98,3 +98,20 @@ the corresponding argmax as y_pred. No duplicate window key per run. Use
 the exact same test sample IDs for comparisons. Teacher rows use only
 valid paired samples (DEAP Fold 5 has no such evaluation rows). The full
 and matched results are computed separately.
+
+## Prediction-only deposit schema
+
+One row represents an evaluated window in one model/fold/seed/protocol.
+Required identifiers: Dataset, Protocol, Model, Fold, Seed, Subject_ID,
+Trial_ID, Window_ID. Provide y_true and y_pred as zero-based integer class
+indices, has_face as 0 or 1, n_classes, and prob_0 through prob_(K-1) as
+calibrated or uncalibrated model probabilities (summing to one). Include
+Stimulus_ID and gender only when authorized and necessary for the associated
+diagnostics; these additional columns are not required for primary metrics.
+The dataset label order is DEAP: HVHA, HVLA, LVHA, LVLA; MAHNOB-HCI: Disgust,
+Amusement, Joy, Fear, Sadness, Neutral. Model identifiers use Teacher,
+Student, EEG-only Baseline, or the exact external architecture names.
+The primary protocol is named primary. No duplicate window key is allowed
+within a model/fold/seed/protocol. For a complete paired comparison the
+Teacher's predictions must cover the valid-face subset of the Student's and
+EEG-only baseline's common held-out windows.
