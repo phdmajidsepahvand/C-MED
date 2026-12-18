@@ -1,0 +1,15 @@
+Dataset,Model,Accuracy_mean,Accuracy_sd,Provenance
+DEAP,Teacher,96.5,0.9,manuscript paired test subset
+DEAP,Student,84.5,1.6,manuscript full EEG test
+DEAP,EEG-only Baseline,78.3,2.4,manuscript full EEG test
+MAHNOB-HCI,Student,69.7,3.8,manuscript full EEG test
+MAHNOB-HCI,EEG-only Baseline,60.5,6.0,manuscript full EEG test
+MAHNOB-HCI,ATCNet,49.3,9.5,manuscript full EEG test
+MAHNOB-HCI,BIOT,41.2,12.0,manuscript full EEG test
+MAHNOB-HCI,Deep4Net,58.4,10.5,manuscript full EEG test
+MAHNOB-HCI,EEGConformer,54.7,8.5,manuscript full EEG test
+MAHNOB-HCI,EEGITNet,52.1,9.0,manuscript full EEG test
+MAHNOB-HCI,EEGNet,44.8,10.0,manuscript full EEG test
+MAHNOB-HCI,EEGSimpleConv,61.2,6.5,manuscript full EEG test
+MAHNOB-HCI,LaBraM,45.6,13.0,manuscript full EEG test
+MAHNOB-HCI,DSTMNet,65.8,5.5,manuscript full EEG test

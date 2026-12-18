@@ -1,0 +1,45 @@
+seeds: [13, 42, 123, 777, 2024]
+sample_rate: 128
+window_seconds: 2
+stride_seconds: 1
+margin_seconds: 2
+face_frames: 10
+face_min_valid: 6
+encoder:
+  hidden: 256
+  kernel_size: 7
+  layers: 3
+  embedding: 256
+  student_head_hidden: 34
+  heads: 8
+  rank: 32
+  face_features: 650
+training:
+  batch_size: 32
+  teacher_epochs: 200
+  student_epochs: 150
+  patience: 15
+  teacher_lr: 0.0001
+  student_lr: 0.00005
+  weight_decay: 0.01
+  tau: 0.07
+  temperature: 4
+  alpha: 0.6
+  contrastive_weight: 0.3
+  bilinear_l2: 0.0001
+  class_balanced: true
+  workers: 0
+  baseline_lr_grid: [0.00005, 0.0001, 0.0003]
+bootstrap_resamples: 2000
+permutations: 10000
+probe_split_seed: 13
+ica:
+  enabled: true
+  seed: 13
+  max_fit_samples: 200000
+  max_iter: 1000
+  frontal_proxy_threshold: 0.45
+  kurtosis_threshold: 12.0
+  max_removed: 4
+  # Optional per-split audited component exclusions may be supplied instead of the heuristic.
+  exclusions_file: null

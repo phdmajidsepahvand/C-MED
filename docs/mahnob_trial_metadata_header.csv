@@ -1,0 +1,1 @@
+subject_id,trial_id,stimulus_id,emotion,eeg_path,sample_rate,channel_names_file,valid_start_s,valid_end_s,video_path,video_valid_start_s,gender,exclude_reason,invalid_eeg_windows,face_features

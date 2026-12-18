@@ -1,0 +1,5 @@
+{
+  "provenance": "Numbers transcribed from the revised manuscript, not an execution of this repository.",
+  "DEAP": {"subjects":32,"valid_eeg_trials":1280,"unique_eeg_windows":70400,"unique_paired_windows":46867,"class_order":["HVHA","HVLA","LVHA","LVLA"],"class_windows":[19030,16390,17490,17490]},
+  "MAHNOB-HCI": {"subjects":27,"valid_eeg_trials":525,"unique_eeg_windows":5617,"unique_paired_windows":5473,"class_order":["Disgust","Amusement","Joy","Fear","Sadness","Neutral"],"class_windows":[1038,985,812,936,874,972]}
+}

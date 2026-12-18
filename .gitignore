@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/*
+data/processed/*
+outputs/**/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!outputs/**/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.pkl
+.env

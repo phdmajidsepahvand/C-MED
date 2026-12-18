@@ -1,0 +1,20 @@
+extends: common.yaml
+dataset: DEAP
+raw_dir: data/raw/deap
+processed_dir: data/processed/deap
+manifest: data/raw/deap/trial_metadata.csv
+classes: [HVHA, HVLA, LVHA, LVLA]
+subject_groups:
+  - [1, 2, 3, 4, 5, 6]
+  - [7, 8, 9, 10, 11, 12]
+  - [13, 14, 15, 16, 17, 18]
+  - [19, 20, 21, 22, 23, 24, 25]
+  - [26, 27, 28, 29, 30, 31, 32]
+video_subjects: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+teacher_internal_validation: {1: [20, 21, 22]}
+expected_subjects: 32
+baseline_seconds: 3
+stimulus_seconds: 60
+rating_threshold: 5.0
+ica:
+  enabled: false

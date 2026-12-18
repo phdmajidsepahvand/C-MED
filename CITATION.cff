@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the associated manuscript when using this research implementation."
+title: "C-MED: Cross-modality enhanced distillation for subject-independent EEG emotion recognition"
+type: software
+authors:
+  - family-names: Sepahvand
+    given-names: Majid
+version: "0.1.0"

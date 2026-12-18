@@ -1,0 +1,17 @@
+extends: common.yaml
+dataset: MAHNOB-HCI
+raw_dir: data/raw/mahnob
+processed_dir: data/processed/mahnob
+manifest: data/raw/mahnob/trial_metadata.csv
+classes: [Disgust, Amusement, Joy, Fear, Sadness, Neutral]
+subject_groups:
+  - [1, 2, 3, 4, 5, 6]
+  - [7, 8, 9, 10, 11, 12]
+  - [13, 14, 15, 16, 17, 18]
+  - [19, 20, 21, 22, 23]
+  - [24, 25, 26, 27]
+expected_subjects: 27
+raw_sample_rate: 256
+center_seconds: 16
+filter_band: [0.5, 40]
+filter_order: 4

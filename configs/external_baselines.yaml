@@ -1,0 +1,12 @@
+# Optional overrides. Factories receive n_chans, n_times, n_outputs, sfreq,
+# channel_names and kwargs; return torch.nn.Module emitting [B,n_outputs] logits.
+# BIOT and LaBraM MUST have genuine pretrained checkpoints/adapters.
+BIOT:
+  factory: null
+  weights: null
+LaBraM:
+  factory: null
+  weights: null
+DSTMNet:
+  factory: null
+  weights: null
