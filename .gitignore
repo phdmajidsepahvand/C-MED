@@ -17,3 +17,8 @@ outputs/**/*
 !outputs/checkpoints/README.md
 !outputs/checkpoints/expected_checkpoints.csv
 !outputs/weights/*_FOLD.pth
+!outputs/predictions/
+!outputs/predictions/**/
+!outputs/predictions/**/*.csv
+!outputs/predictions/**/*.json
+!outputs/predictions/**/.gitkeep
