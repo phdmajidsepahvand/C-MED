@@ -220,3 +220,9 @@ complete analysis/deposit. They do not generate or infer predictions or weights.
 The revised reconstruction also explicitly sets the manuscript's weight
 decay (1e-4), cosine schedule (minimum learning rate 1e-6), and encoder/MLP
 dropout (0.2/0.3); the exact original model layout remains unverified.
+
+## Permanent Archive
+
+Version: v3
+
+DOI: https://doi.org/10.5281/zenodo.25409633
