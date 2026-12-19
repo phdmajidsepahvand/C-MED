@@ -12,3 +12,5 @@ outputs/**/*
 *.ckpt
 *.pkl
 .env
+!outputs/**/
+!outputs/**/.gitkeep
