@@ -14,3 +14,6 @@ outputs/**/*
 .env
 !outputs/**/
 !outputs/**/.gitkeep
+!outputs/checkpoints/
+!outputs/checkpoints/README.md
+!outputs/checkpoints/.gitkeep
