@@ -22,3 +22,9 @@ outputs/**/*
 !outputs/predictions/**/*.csv
 !outputs/predictions/**/*.json
 !outputs/predictions/**/.gitkeep
+!outputs/figures/
+!outputs/figures/**/
+!outputs/figures/**/*.png
+!outputs/figures/**/*.jpg
+!outputs/figures/**/*.pdf
+!outputs/figures/**/*.svg
