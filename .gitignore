@@ -14,6 +14,6 @@ outputs/**/*
 .env
 !outputs/**/
 !outputs/**/.gitkeep
-!outputs/checkpoints/
 !outputs/checkpoints/README.md
-!outputs/checkpoints/.gitkeep
+!outputs/checkpoints/expected_checkpoints.csv
+!outputs/weights/*_FOLD.pth

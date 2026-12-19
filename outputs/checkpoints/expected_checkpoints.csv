@@ -1,0 +1,151 @@
+dataset,protocol,model,fold,seed,expected_file
+DEAP,primary,Teacher,1,13,checkpoints/DEAP/primary/Teacher/fold_01/seed_13.pt
+DEAP,primary,Teacher,1,42,checkpoints/DEAP/primary/Teacher/fold_01/seed_42.pt
+DEAP,primary,Teacher,1,123,checkpoints/DEAP/primary/Teacher/fold_01/seed_123.pt
+DEAP,primary,Teacher,1,777,checkpoints/DEAP/primary/Teacher/fold_01/seed_777.pt
+DEAP,primary,Teacher,1,2024,checkpoints/DEAP/primary/Teacher/fold_01/seed_2024.pt
+DEAP,primary,Teacher,2,13,checkpoints/DEAP/primary/Teacher/fold_02/seed_13.pt
+DEAP,primary,Teacher,2,42,checkpoints/DEAP/primary/Teacher/fold_02/seed_42.pt
+DEAP,primary,Teacher,2,123,checkpoints/DEAP/primary/Teacher/fold_02/seed_123.pt
+DEAP,primary,Teacher,2,777,checkpoints/DEAP/primary/Teacher/fold_02/seed_777.pt
+DEAP,primary,Teacher,2,2024,checkpoints/DEAP/primary/Teacher/fold_02/seed_2024.pt
+DEAP,primary,Teacher,3,13,checkpoints/DEAP/primary/Teacher/fold_03/seed_13.pt
+DEAP,primary,Teacher,3,42,checkpoints/DEAP/primary/Teacher/fold_03/seed_42.pt
+DEAP,primary,Teacher,3,123,checkpoints/DEAP/primary/Teacher/fold_03/seed_123.pt
+DEAP,primary,Teacher,3,777,checkpoints/DEAP/primary/Teacher/fold_03/seed_777.pt
+DEAP,primary,Teacher,3,2024,checkpoints/DEAP/primary/Teacher/fold_03/seed_2024.pt
+DEAP,primary,Teacher,4,13,checkpoints/DEAP/primary/Teacher/fold_04/seed_13.pt
+DEAP,primary,Teacher,4,42,checkpoints/DEAP/primary/Teacher/fold_04/seed_42.pt
+DEAP,primary,Teacher,4,123,checkpoints/DEAP/primary/Teacher/fold_04/seed_123.pt
+DEAP,primary,Teacher,4,777,checkpoints/DEAP/primary/Teacher/fold_04/seed_777.pt
+DEAP,primary,Teacher,4,2024,checkpoints/DEAP/primary/Teacher/fold_04/seed_2024.pt
+DEAP,primary,Teacher,5,13,checkpoints/DEAP/primary/Teacher/fold_05/seed_13.pt
+DEAP,primary,Teacher,5,42,checkpoints/DEAP/primary/Teacher/fold_05/seed_42.pt
+DEAP,primary,Teacher,5,123,checkpoints/DEAP/primary/Teacher/fold_05/seed_123.pt
+DEAP,primary,Teacher,5,777,checkpoints/DEAP/primary/Teacher/fold_05/seed_777.pt
+DEAP,primary,Teacher,5,2024,checkpoints/DEAP/primary/Teacher/fold_05/seed_2024.pt
+DEAP,primary,Student,1,13,checkpoints/DEAP/primary/Student/fold_01/seed_13.pt
+DEAP,primary,Student,1,42,checkpoints/DEAP/primary/Student/fold_01/seed_42.pt
+DEAP,primary,Student,1,123,checkpoints/DEAP/primary/Student/fold_01/seed_123.pt
+DEAP,primary,Student,1,777,checkpoints/DEAP/primary/Student/fold_01/seed_777.pt
+DEAP,primary,Student,1,2024,checkpoints/DEAP/primary/Student/fold_01/seed_2024.pt
+DEAP,primary,Student,2,13,checkpoints/DEAP/primary/Student/fold_02/seed_13.pt
+DEAP,primary,Student,2,42,checkpoints/DEAP/primary/Student/fold_02/seed_42.pt
+DEAP,primary,Student,2,123,checkpoints/DEAP/primary/Student/fold_02/seed_123.pt
+DEAP,primary,Student,2,777,checkpoints/DEAP/primary/Student/fold_02/seed_777.pt
+DEAP,primary,Student,2,2024,checkpoints/DEAP/primary/Student/fold_02/seed_2024.pt
+DEAP,primary,Student,3,13,checkpoints/DEAP/primary/Student/fold_03/seed_13.pt
+DEAP,primary,Student,3,42,checkpoints/DEAP/primary/Student/fold_03/seed_42.pt
+DEAP,primary,Student,3,123,checkpoints/DEAP/primary/Student/fold_03/seed_123.pt
+DEAP,primary,Student,3,777,checkpoints/DEAP/primary/Student/fold_03/seed_777.pt
+DEAP,primary,Student,3,2024,checkpoints/DEAP/primary/Student/fold_03/seed_2024.pt
+DEAP,primary,Student,4,13,checkpoints/DEAP/primary/Student/fold_04/seed_13.pt
+DEAP,primary,Student,4,42,checkpoints/DEAP/primary/Student/fold_04/seed_42.pt
+DEAP,primary,Student,4,123,checkpoints/DEAP/primary/Student/fold_04/seed_123.pt
+DEAP,primary,Student,4,777,checkpoints/DEAP/primary/Student/fold_04/seed_777.pt
+DEAP,primary,Student,4,2024,checkpoints/DEAP/primary/Student/fold_04/seed_2024.pt
+DEAP,primary,Student,5,13,checkpoints/DEAP/primary/Student/fold_05/seed_13.pt
+DEAP,primary,Student,5,42,checkpoints/DEAP/primary/Student/fold_05/seed_42.pt
+DEAP,primary,Student,5,123,checkpoints/DEAP/primary/Student/fold_05/seed_123.pt
+DEAP,primary,Student,5,777,checkpoints/DEAP/primary/Student/fold_05/seed_777.pt
+DEAP,primary,Student,5,2024,checkpoints/DEAP/primary/Student/fold_05/seed_2024.pt
+DEAP,primary,EEG-only Baseline,1,13,checkpoints/DEAP/primary/EEG-only Baseline/fold_01/seed_13.pt
+DEAP,primary,EEG-only Baseline,1,42,checkpoints/DEAP/primary/EEG-only Baseline/fold_01/seed_42.pt
+DEAP,primary,EEG-only Baseline,1,123,checkpoints/DEAP/primary/EEG-only Baseline/fold_01/seed_123.pt
+DEAP,primary,EEG-only Baseline,1,777,checkpoints/DEAP/primary/EEG-only Baseline/fold_01/seed_777.pt
+DEAP,primary,EEG-only Baseline,1,2024,checkpoints/DEAP/primary/EEG-only Baseline/fold_01/seed_2024.pt
+DEAP,primary,EEG-only Baseline,2,13,checkpoints/DEAP/primary/EEG-only Baseline/fold_02/seed_13.pt
+DEAP,primary,EEG-only Baseline,2,42,checkpoints/DEAP/primary/EEG-only Baseline/fold_02/seed_42.pt
+DEAP,primary,EEG-only Baseline,2,123,checkpoints/DEAP/primary/EEG-only Baseline/fold_02/seed_123.pt
+DEAP,primary,EEG-only Baseline,2,777,checkpoints/DEAP/primary/EEG-only Baseline/fold_02/seed_777.pt
+DEAP,primary,EEG-only Baseline,2,2024,checkpoints/DEAP/primary/EEG-only Baseline/fold_02/seed_2024.pt
+DEAP,primary,EEG-only Baseline,3,13,checkpoints/DEAP/primary/EEG-only Baseline/fold_03/seed_13.pt
+DEAP,primary,EEG-only Baseline,3,42,checkpoints/DEAP/primary/EEG-only Baseline/fold_03/seed_42.pt
+DEAP,primary,EEG-only Baseline,3,123,checkpoints/DEAP/primary/EEG-only Baseline/fold_03/seed_123.pt
+DEAP,primary,EEG-only Baseline,3,777,checkpoints/DEAP/primary/EEG-only Baseline/fold_03/seed_777.pt
+DEAP,primary,EEG-only Baseline,3,2024,checkpoints/DEAP/primary/EEG-only Baseline/fold_03/seed_2024.pt
+DEAP,primary,EEG-only Baseline,4,13,checkpoints/DEAP/primary/EEG-only Baseline/fold_04/seed_13.pt
+DEAP,primary,EEG-only Baseline,4,42,checkpoints/DEAP/primary/EEG-only Baseline/fold_04/seed_42.pt
+DEAP,primary,EEG-only Baseline,4,123,checkpoints/DEAP/primary/EEG-only Baseline/fold_04/seed_123.pt
+DEAP,primary,EEG-only Baseline,4,777,checkpoints/DEAP/primary/EEG-only Baseline/fold_04/seed_777.pt
+DEAP,primary,EEG-only Baseline,4,2024,checkpoints/DEAP/primary/EEG-only Baseline/fold_04/seed_2024.pt
+DEAP,primary,EEG-only Baseline,5,13,checkpoints/DEAP/primary/EEG-only Baseline/fold_05/seed_13.pt
+DEAP,primary,EEG-only Baseline,5,42,checkpoints/DEAP/primary/EEG-only Baseline/fold_05/seed_42.pt
+DEAP,primary,EEG-only Baseline,5,123,checkpoints/DEAP/primary/EEG-only Baseline/fold_05/seed_123.pt
+DEAP,primary,EEG-only Baseline,5,777,checkpoints/DEAP/primary/EEG-only Baseline/fold_05/seed_777.pt
+DEAP,primary,EEG-only Baseline,5,2024,checkpoints/DEAP/primary/EEG-only Baseline/fold_05/seed_2024.pt
+MAHNOB-HCI,primary,Teacher,1,13,checkpoints/MAHNOB-HCI/primary/Teacher/fold_01/seed_13.pt
+MAHNOB-HCI,primary,Teacher,1,42,checkpoints/MAHNOB-HCI/primary/Teacher/fold_01/seed_42.pt
+MAHNOB-HCI,primary,Teacher,1,123,checkpoints/MAHNOB-HCI/primary/Teacher/fold_01/seed_123.pt
+MAHNOB-HCI,primary,Teacher,1,777,checkpoints/MAHNOB-HCI/primary/Teacher/fold_01/seed_777.pt
+MAHNOB-HCI,primary,Teacher,1,2024,checkpoints/MAHNOB-HCI/primary/Teacher/fold_01/seed_2024.pt
+MAHNOB-HCI,primary,Teacher,2,13,checkpoints/MAHNOB-HCI/primary/Teacher/fold_02/seed_13.pt
+MAHNOB-HCI,primary,Teacher,2,42,checkpoints/MAHNOB-HCI/primary/Teacher/fold_02/seed_42.pt
+MAHNOB-HCI,primary,Teacher,2,123,checkpoints/MAHNOB-HCI/primary/Teacher/fold_02/seed_123.pt
+MAHNOB-HCI,primary,Teacher,2,777,checkpoints/MAHNOB-HCI/primary/Teacher/fold_02/seed_777.pt
+MAHNOB-HCI,primary,Teacher,2,2024,checkpoints/MAHNOB-HCI/primary/Teacher/fold_02/seed_2024.pt
+MAHNOB-HCI,primary,Teacher,3,13,checkpoints/MAHNOB-HCI/primary/Teacher/fold_03/seed_13.pt
+MAHNOB-HCI,primary,Teacher,3,42,checkpoints/MAHNOB-HCI/primary/Teacher/fold_03/seed_42.pt
+MAHNOB-HCI,primary,Teacher,3,123,checkpoints/MAHNOB-HCI/primary/Teacher/fold_03/seed_123.pt
+MAHNOB-HCI,primary,Teacher,3,777,checkpoints/MAHNOB-HCI/primary/Teacher/fold_03/seed_777.pt
+MAHNOB-HCI,primary,Teacher,3,2024,checkpoints/MAHNOB-HCI/primary/Teacher/fold_03/seed_2024.pt
+MAHNOB-HCI,primary,Teacher,4,13,checkpoints/MAHNOB-HCI/primary/Teacher/fold_04/seed_13.pt
+MAHNOB-HCI,primary,Teacher,4,42,checkpoints/MAHNOB-HCI/primary/Teacher/fold_04/seed_42.pt
+MAHNOB-HCI,primary,Teacher,4,123,checkpoints/MAHNOB-HCI/primary/Teacher/fold_04/seed_123.pt
+MAHNOB-HCI,primary,Teacher,4,777,checkpoints/MAHNOB-HCI/primary/Teacher/fold_04/seed_777.pt
+MAHNOB-HCI,primary,Teacher,4,2024,checkpoints/MAHNOB-HCI/primary/Teacher/fold_04/seed_2024.pt
+MAHNOB-HCI,primary,Teacher,5,13,checkpoints/MAHNOB-HCI/primary/Teacher/fold_05/seed_13.pt
+MAHNOB-HCI,primary,Teacher,5,42,checkpoints/MAHNOB-HCI/primary/Teacher/fold_05/seed_42.pt
+MAHNOB-HCI,primary,Teacher,5,123,checkpoints/MAHNOB-HCI/primary/Teacher/fold_05/seed_123.pt
+MAHNOB-HCI,primary,Teacher,5,777,checkpoints/MAHNOB-HCI/primary/Teacher/fold_05/seed_777.pt
+MAHNOB-HCI,primary,Teacher,5,2024,checkpoints/MAHNOB-HCI/primary/Teacher/fold_05/seed_2024.pt
+MAHNOB-HCI,primary,Student,1,13,checkpoints/MAHNOB-HCI/primary/Student/fold_01/seed_13.pt
+MAHNOB-HCI,primary,Student,1,42,checkpoints/MAHNOB-HCI/primary/Student/fold_01/seed_42.pt
+MAHNOB-HCI,primary,Student,1,123,checkpoints/MAHNOB-HCI/primary/Student/fold_01/seed_123.pt
+MAHNOB-HCI,primary,Student,1,777,checkpoints/MAHNOB-HCI/primary/Student/fold_01/seed_777.pt
+MAHNOB-HCI,primary,Student,1,2024,checkpoints/MAHNOB-HCI/primary/Student/fold_01/seed_2024.pt
+MAHNOB-HCI,primary,Student,2,13,checkpoints/MAHNOB-HCI/primary/Student/fold_02/seed_13.pt
+MAHNOB-HCI,primary,Student,2,42,checkpoints/MAHNOB-HCI/primary/Student/fold_02/seed_42.pt
+MAHNOB-HCI,primary,Student,2,123,checkpoints/MAHNOB-HCI/primary/Student/fold_02/seed_123.pt
+MAHNOB-HCI,primary,Student,2,777,checkpoints/MAHNOB-HCI/primary/Student/fold_02/seed_777.pt
+MAHNOB-HCI,primary,Student,2,2024,checkpoints/MAHNOB-HCI/primary/Student/fold_02/seed_2024.pt
+MAHNOB-HCI,primary,Student,3,13,checkpoints/MAHNOB-HCI/primary/Student/fold_03/seed_13.pt
+MAHNOB-HCI,primary,Student,3,42,checkpoints/MAHNOB-HCI/primary/Student/fold_03/seed_42.pt
+MAHNOB-HCI,primary,Student,3,123,checkpoints/MAHNOB-HCI/primary/Student/fold_03/seed_123.pt
+MAHNOB-HCI,primary,Student,3,777,checkpoints/MAHNOB-HCI/primary/Student/fold_03/seed_777.pt
+MAHNOB-HCI,primary,Student,3,2024,checkpoints/MAHNOB-HCI/primary/Student/fold_03/seed_2024.pt
+MAHNOB-HCI,primary,Student,4,13,checkpoints/MAHNOB-HCI/primary/Student/fold_04/seed_13.pt
+MAHNOB-HCI,primary,Student,4,42,checkpoints/MAHNOB-HCI/primary/Student/fold_04/seed_42.pt
+MAHNOB-HCI,primary,Student,4,123,checkpoints/MAHNOB-HCI/primary/Student/fold_04/seed_123.pt
+MAHNOB-HCI,primary,Student,4,777,checkpoints/MAHNOB-HCI/primary/Student/fold_04/seed_777.pt
+MAHNOB-HCI,primary,Student,4,2024,checkpoints/MAHNOB-HCI/primary/Student/fold_04/seed_2024.pt
+MAHNOB-HCI,primary,Student,5,13,checkpoints/MAHNOB-HCI/primary/Student/fold_05/seed_13.pt
+MAHNOB-HCI,primary,Student,5,42,checkpoints/MAHNOB-HCI/primary/Student/fold_05/seed_42.pt
+MAHNOB-HCI,primary,Student,5,123,checkpoints/MAHNOB-HCI/primary/Student/fold_05/seed_123.pt
+MAHNOB-HCI,primary,Student,5,777,checkpoints/MAHNOB-HCI/primary/Student/fold_05/seed_777.pt
+MAHNOB-HCI,primary,Student,5,2024,checkpoints/MAHNOB-HCI/primary/Student/fold_05/seed_2024.pt
+MAHNOB-HCI,primary,EEG-only Baseline,1,13,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_01/seed_13.pt
+MAHNOB-HCI,primary,EEG-only Baseline,1,42,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_01/seed_42.pt
+MAHNOB-HCI,primary,EEG-only Baseline,1,123,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_01/seed_123.pt
+MAHNOB-HCI,primary,EEG-only Baseline,1,777,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_01/seed_777.pt
+MAHNOB-HCI,primary,EEG-only Baseline,1,2024,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_01/seed_2024.pt
+MAHNOB-HCI,primary,EEG-only Baseline,2,13,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_02/seed_13.pt
+MAHNOB-HCI,primary,EEG-only Baseline,2,42,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_02/seed_42.pt
+MAHNOB-HCI,primary,EEG-only Baseline,2,123,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_02/seed_123.pt
+MAHNOB-HCI,primary,EEG-only Baseline,2,777,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_02/seed_777.pt
+MAHNOB-HCI,primary,EEG-only Baseline,2,2024,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_02/seed_2024.pt
+MAHNOB-HCI,primary,EEG-only Baseline,3,13,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_03/seed_13.pt
+MAHNOB-HCI,primary,EEG-only Baseline,3,42,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_03/seed_42.pt
+MAHNOB-HCI,primary,EEG-only Baseline,3,123,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_03/seed_123.pt
+MAHNOB-HCI,primary,EEG-only Baseline,3,777,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_03/seed_777.pt
+MAHNOB-HCI,primary,EEG-only Baseline,3,2024,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_03/seed_2024.pt
+MAHNOB-HCI,primary,EEG-only Baseline,4,13,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_04/seed_13.pt
+MAHNOB-HCI,primary,EEG-only Baseline,4,42,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_04/seed_42.pt
+MAHNOB-HCI,primary,EEG-only Baseline,4,123,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_04/seed_123.pt
+MAHNOB-HCI,primary,EEG-only Baseline,4,777,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_04/seed_777.pt
+MAHNOB-HCI,primary,EEG-only Baseline,4,2024,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_04/seed_2024.pt
+MAHNOB-HCI,primary,EEG-only Baseline,5,13,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_05/seed_13.pt
+MAHNOB-HCI,primary,EEG-only Baseline,5,42,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_05/seed_42.pt
+MAHNOB-HCI,primary,EEG-only Baseline,5,123,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_05/seed_123.pt
+MAHNOB-HCI,primary,EEG-only Baseline,5,777,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_05/seed_777.pt
+MAHNOB-HCI,primary,EEG-only Baseline,5,2024,checkpoints/MAHNOB-HCI/primary/EEG-only Baseline/fold_05/seed_2024.pt
